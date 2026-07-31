@@ -1,20 +1,23 @@
 ### Hi, I'm Sudhakar Maheshwaran 👋
-Full-Stack Software Developer | Java Spring Boot • React.js/Next.js • Node.js
+Full Stack Software Engineer | Java Spring Boot • React.js/Next.js • Node.js
 
-I build end-to-end web, desktop, and IoT applications across EV, surveillance,
-and smart automation domains — from database schema to production UI.
+I deliver enterprise web apps, IoT platforms, and payment-integrated systems
+end-to-end — requirement gathering, architecture, frontend/backend, database
+design, testing, and deployment.
 
-- 🔭 Currently building real-time IoT and dashboard systems at Transzio® Integral Systems LLP
+- 🔭 Currently building CPIP (Central Payment Integration Platform) and IoT vending systems at Transzio® Integral Systems LLP
 - 🛠 Backend: Java, Spring Boot, Node.js, Express.js, REST APIs
-- 🎨 Frontend: React.js, Next.js, TypeScript, Tailwind CSS, Ant Design
+- 🎨 Frontend: React.js, Next.js, TypeScript, Redux, Tailwind CSS, Ant Design
 - 🗄 Database: MySQL, Prisma ORM
-- 📡 Real-time/IoT: MQTT, ESP8266, CAN bus
+- 📡 Real-time/IoT: WebSocket, MQTT, ESP8266
+- 💳 Payments: PhonePe, UPI integration
 - 📫 Reach me: sudhakar33mkr@gmail.com | linkedin.com/in/sudhakar-mkr
 
 ### Featured Projects
 | Project | Description | Stack |
 |---|---|---|
-| [Vendsago](#) | Smart IoT coffee vending system — real-time monitoring, UPI payments, analytics dashboard | React, IoT (ESP8266, MQTT), PHP, MySQL |
+| [CPIP – Central Payment Integration Platform](#) | Centralized platform to standardize payment processing across products | Java, Spring Boot, Next.js, MySQL |
+| [Vendsago](#) | Smart IoT coffee vending system — real-time monitoring, UPI payments, analytics dashboard | Next.js, Node.js/Express, IoT (ESP8266, MQTT), MySQL |
 | [Dealer Management System](#) | Dealer onboarding, sales tracking, order management, reporting | Next.js, TypeScript, Node.js, MySQL |
 | [Battery Management System](#) | Real-time CAN data read/write for EV battery monitoring | Electron.js, Node.js, TypeScript |
 | [Smart Surveillance Management System](#) | Machine/camera monitoring, QR-based access, role-based auth | React (Vite), Node.js, Express, Prisma, MySQL |
